@@ -1,0 +1,14 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: gcc --version | head -1 && node test/compile.js any gcc g++
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq mingw-w64 > /dev/null
+      - run: node test/compile.js windows x86_64-w64-mingw32-gcc x86_64-w64-mingw32-g++

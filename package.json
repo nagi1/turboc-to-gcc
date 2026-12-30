@@ -1,0 +1,15 @@
+{
+  "name": "turboc-to-gcc",
+  "version": "1.0.0",
+  "description": "Convert Turbo C and Turbo C++ code to code that compiles in GCC, MinGW and Clang",
+  "main": "index.js",
+  "bin": { "turboc-to-gcc": "bin/turboc-to-gcc.js" },
+  "files": ["index.js", "bin"],
+  "scripts": { "test": "node --test test/convert.test.js" },
+  "keywords": ["turbo-c", "turbo-cpp", "borland", "conio", "gcc", "mingw", "converter", "dos"],
+  "homepage": "https://turboc.io/tools/turbo-c-to-gcc/",
+  "repository": { "type": "git", "url": "git+https://github.com/nagi1/turboc-to-gcc.git" },
+  "author": "Ahmed Nagi",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
